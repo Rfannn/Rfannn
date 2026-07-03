@@ -19,7 +19,7 @@
 ![](https://github-readme-stats.vercel.app/api?username=Rfannn&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Rfannn&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rfannn&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-  [![Rfannn's GitHub stats](https://github-stats-extended.vercel.app/api/?username=Rfannn&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Anurag's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)](https://github-stats-extended.vercel.app/api/?username=anuraghazra&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Anurag's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)
+  [![Rfannn's GitHub stats](https://github-stats-extended.vercel.app/api/?username=Rfannn&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Rfannn's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)](https://github-stats-extended.vercel.app/api/?username=Rfannn&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Rfannn's+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed)
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Rfannn&theme=radical&no-frame=false&no-bg=true&margin-w=4)
